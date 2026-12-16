@@ -1,0 +1,7 @@
+# Source material, not needed on the live site
+IPCamOutlet Product Images.zip
+images/
+
+# OS / editor
+Thumbs.db
+.DS_Store
