@@ -11,33 +11,33 @@ Self-contained HTML pages (all CSS and JS inline, Google Fonts only) that show h
 - `IPCamOutlet Product Images.zip` – the original photos; not needed for publishing.
 - `images/` – all full-size product photos downloaded from ipcamoutlet.com on 16 Dec 2026, renamed per model. Source material only; the page does not link to them.
 
-The page shows the shop's real catalogue and prices as listed on ipcamoutlet.com on 16 Dec 2026: Dahua IPC-HDW2441T-S, DH-IPC-HFW2441S-S, IPC-HDW3849HP-AS-PV; Hikvision DS-2CD3347G2E-LUF, DS-2CD2387G2H-LISU/SL (wit and zwart), DS-2CD2387G3-LIS2UY; Hikvision DS-7604 / 7608 / 7616 recorders; WD Purple 4TB. All have the shop's own photo except the WD Purple (the shop's image for it is a stock photo of wall cameras, so it keeps a line illustration). The Dahua IPC-HFW2849S-S-IL is left out because the shop shows it with an eyeball-camera photo that does not match the bullet model.
+The page shows the shop's catalogue and prices as listed on ipcamoutlet.com on 16 Dec 2026: Dahua IPC-HDW2441T-S, DH-IPC-HFW2441S-S, IPC-HDW3849HP-AS-PV; Hikvision DS-2CD3347G2E-LUF, DS-2CD2387G2H-LISU/SL (wit and zwart), DS-2CD2387G3-LIS2UY; Hikvision DS-7604 / 7608 / 7616 recorders; WD Purple 4TB. Added at TDM's request: Dahua NVR4104HS-P-4KS3, NVR4108HS-8P-4KS3 and DHI-NVR4216-16P-4KS3, with prices from TDM's brief (these did not appear in the shop's product sitemap on 16 Dec 2026, so confirm them with Samir). Products with a shop photo show it; the Dahua recorders and the WD Purple use a line illustration. The Dahua IPC-HFW2849S-S-IL is left out because the shop shows it with an eyeball-camera photo that does not match the bullet model.
 
-Recorder rule in the builder: up to 4 cameras → DS-7604NXI-K1/4P, 5 to 8 → DS-7608NXI-K2/8P, more than 8 → DS-7616NXI-K2/16P, for both brands (the shop sells Hikvision recorders only).
+Recorder rule (homepage builder and keuzehulp): the recorder always matches the camera brand.
+- Dahua: up to 4 cameras → NVR4104HS-P-4KS3, 5–8 → NVR4108HS-8P-4KS3, more than 8 → DHI-NVR4216-16P-4KS3.
+- Hikvision: up to 4 cameras → DS-7604NXI-K1/4P, 5–8 → DS-7608NXI-K2/8P, more than 8 → DS-7616NXI-K2/16P.
 
 ## What is in the page
 
 1. Announcement bar – *Gratis verzending in heel Nederland*
 2. Sticky header with wordmark, nav, search field, cart counter and mobile menu
-3. Hero with a "live view" frame (channel label, REC dot, live clock, slow scan line)
+3. Hero with a product carousel in a large circle (prev/next arrows, caption with price) and a category strip; on mobile the carousel sits directly below the buttons
 4. **Stel uw camerasysteem samen** – interactive system builder (brand → number of cameras → camera type). It adds the matching PoE recorder and a WD Purple 4TB disk automatically, shows a live summary with totals incl. BTW, and opens WhatsApp with a prefilled Dutch message.
 5. Shop per categorie
 6. Onze populairste producten – real products and prices from the live shop, filter chips Alles / Dahua / Hikvision
-7. Onze merken (Dahua: WizSense / WizColor, Hikvision: ColorVu / AcuSense)
+7. Onze merken (Dahua: WizSense / Starlight / TiOC, Hikvision: ColorVu / AcuSense)
 8. Beveilig uw woning / Beveilig uw bedrijf
 9. Onze werkwijze (Advies → Bestelling → Levering → Installatie + Nazorg)
 10. Waarom kiezen voor IpCamOutlet?
 11. Veelgestelde vragen (accordion)
 12. Contact CTA with WhatsApp and phone buttons
-13. Footer with company details, KvK, BTW and payment methods (iDEAL, Visa, Mastercard)
+13. Footer (identical on all three pages) with company details, KvK, BTW, payment methods (iDEAL, Visa, Mastercard) and links to the shop's real Herroepingsrecht, Algemene voorwaarden and Privacybeleid pages
 14. Slim concept bar: *Conceptontwerp voor IpCamOutlet.com, gemaakt door TDM*
-
-Recorder rule in the builder: Dahua ≤ 4 cameras → NVR4104HS-P-4KS3, 5–8 → NVR4108HS-8P-4KS3, > 8 → DHI-NVR4216-16P-4KS3. Hikvision always → DS-7616NXI-K2/16P.
 
 ## Honesty notes
 
 - No reviews, star ratings, customer counts, stock levels, delivery times or warranty periods are shown.
-- Only the products and prices from the brief are used. "In winkelwagen" only updates the header counter; there is no checkout and no form collects data.
+- Only the products and prices listed above are used. "In winkelwagen" only updates the header counter; there is no checkout and no form collects data.
 - The page carries `<meta name="robots" content="noindex, nofollow">` so it never competes with the real shop in Google.
 
 ## Publish on GitHub Pages

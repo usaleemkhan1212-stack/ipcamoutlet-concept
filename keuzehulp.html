@@ -178,6 +178,10 @@ ul,ol{margin:0;padding:0;list-style:none}
   .mobile-nav__foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:10px}
   .footer__grid{grid-template-columns:1fr 1fr}
 }
+@media (max-width:767.98px){
+  .header__inner{justify-content:space-between}
+  .header__actions{margin-left:auto;margin-right:0}
+}
 @media (max-width:720px){
   :root{--gutter:16px}
   .header__inner{height:62px}
@@ -280,7 +284,7 @@ ul,ol{margin:0;padding:0;list-style:none}
     <div class="faq">
       <details><summary>Is het advies vrijblijvend?</summary><div class="faq__body">Ja. De keuzehulp is gratis en u hoeft geen gegevens achter te laten. Pas als u via WhatsApp contact opneemt, kijkt een specialist met u mee.</div></details>
       <details><summary>Kan ik een ander aantal camera's kiezen dan in het advies?</summary><div class="faq__body">Zeker. Het advies is een startpunt. Met de systeemsamensteller op de homepage kiest u zelf merk, aantal camera's en cameratype, en wij voegen de passende recorder en opslag toe.</div></details>
-      <details><summary>Werken Dahua-camera's op een Hikvision-recorder?</summary><div class="faq__body">In ons assortiment leveren wij Hikvision PoE-recorders bij beide cameramerken. Wij stemmen het systeem vooraf op elkaar af, zodat beeld en opname direct werken.</div></details>
+      <details><summary>Welke recorder krijg ik bij mijn camera's?</summary><div class="faq__body">U krijgt altijd een recorder van hetzelfde merk als uw camera's, met genoeg PoE-poorten voor het aantal camera's: een Dahua-recorder bij Dahua-camera's en een Hikvision-recorder bij Hikvision-camera's. Zo werken beeld en opname direct samen.</div></details>
       <details><summary>Zijn de prijzen actueel?</summary><div class="faq__body">De prijzen in de keuzehulp zijn de prijzen uit onze webshop, inclusief BTW. Verzending binnen Nederland is altijd gratis.</div></details>
     </div>
   </div>
@@ -301,13 +305,50 @@ ul,ol{margin:0;padding:0;list-style:none}
     <div class="footer__grid">
       <div>
         <span class="brand"><svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#2563EB"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#fff"/></svg>IpCam<em>Outlet</em></span>
-        <div class="footer__addr"><p>IpCamOutlet.com</p><p>Van der Pekstraat 88-H<br>1031 EG Amsterdam</p><p><a href="tel:+31646900070">06 4690 0070</a> · <a href="mailto:info@ipcamoutlet.com">info@ipcamoutlet.com</a></p><p>Openingstijden: ma–za 09:00–18:00</p></div>
+        <div class="footer__addr">
+          <p>IpCamOutlet.com</p>
+          <p>Van der Pekstraat 88-H<br>1031 EG Amsterdam</p>
+          <p><a href="tel:+31646900070">06 4690 0070</a> · <a href="mailto:info@ipcamoutlet.com">info@ipcamoutlet.com</a></p>
+          <p>Openingstijden: ma–za 09:00–18:00</p>
+        </div>
       </div>
-      <div><h4>Webshop</h4><ul><li><a href="index.html#producten">Beveiligingscamera's</a></li><li><a href="index.html#producten">Recorders</a></li><li><a href="index.html#samenstellen">Camerasysteem Pakketten</a></li><li><a href="index.html#producten">Accessoires</a></li><li><a href="index.html#contact">Intercomkits</a></li></ul></div>
-      <div><h4>Gratis tools</h4><ul><li><a href="keuzehulp.html">Camera-keuzehulp</a></li><li><a href="privacy-check.html">Privacy-check</a></li><li><a href="index.html#werkwijze">Werkwijze</a></li><li><a href="index.html#faq">Verzending &amp; garantie</a></li><li><a href="#">Algemene voorwaarden</a></li><li><a href="#">Privacybeleid</a></li></ul></div>
-      <div><h4>Veilig betalen</h4><ul class="pay" aria-label="Betaalmethoden"><li class="ideal">iDEAL</li><li class="visa">VISA</li><li class="mc">Mastercard</li></ul><p style="margin-top:16px;font-size:.86rem">Alle prijzen inclusief BTW. Gratis verzending in heel Nederland.</p></div>
+      <div>
+        <h4>Webshop</h4>
+        <ul>
+          <li><a href="index.html#producten">Beveiligingscamera's</a></li>
+          <li><a href="index.html#producten">Recorders</a></li>
+          <li><a href="index.html#samenstellen">Camerasysteempakketten</a></li>
+          <li><a href="index.html#producten">Accessoires</a></li>
+          <li><a href="index.html#contact">Intercomkits</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Service</h4>
+        <ul>
+          <li><a href="keuzehulp.html">Camera-keuzehulp</a></li>
+          <li><a href="privacy-check.html">Privacy-check</a></li>
+          <li><a href="index.html#werkwijze">Werkwijze</a></li>
+          <li><a href="index.html#contact">Installatie &amp; advies</a></li>
+          <li><a href="index.html#faq">Verzending &amp; garantie</a></li>
+          <li><a href="https://www.ipcamoutlet.com/herroepingsrecht/" target="_blank" rel="noopener">Herroepingsrecht</a></li>
+          <li><a href="https://www.ipcamoutlet.com/algemene-voorwaarden/" target="_blank" rel="noopener">Algemene voorwaarden</a></li>
+          <li><a href="https://www.ipcamoutlet.com/privacy-policy/" target="_blank" rel="noopener">Privacybeleid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Veilig betalen</h4>
+        <ul class="pay" aria-label="Betaalmethoden">
+          <li class="ideal">iDEAL</li>
+          <li class="visa">VISA</li>
+          <li class="mc">Mastercard</li>
+        </ul>
+        <p style="margin-top:16px;font-size:.86rem">Alle prijzen inclusief BTW. Gratis verzending in heel Nederland.</p>
+      </div>
     </div>
-    <div class="footer__bottom"><span>© 2026 IpCamOutlet.com · Alle rechten voorbehouden</span><span><b>KvK</b> 63020904 · <b>BTW</b> NL855058262B01</span></div>
+    <div class="footer__bottom">
+      <span>© 2026 IpCamOutlet.com · Alle rechten voorbehouden</span>
+      <span><b>KvK</b> 63020904 · <b>BTW</b> NL855058262B01</span>
+    </div>
   </div>
 </footer>
 <div class="conceptbar">Conceptontwerp voor IpCamOutlet.com, gemaakt door TDM · <a href="https://thedigitalmarketing.services" target="_blank" rel="noopener">thedigitalmarketing.services</a></div>
@@ -323,6 +364,9 @@ ul,ol{margin:0;padding:0;list-style:none}
     'h-3347': {brand:'Hikvision', name:'Hikvision DS-2CD3347G2E-LUF', spec:'4MP ColorVu Turret, nachtbeeld in kleur', ill:'turret', was:17500, now:14000},
     'h-2387b':{brand:'Hikvision', name:'Hikvision DS-2CD2387G2H-LISU/SL', spec:'8MP ColorVu Turret, zwart', ill:'turret', dark:true, was:29500, now:24000},
     'h-2387g3':{brand:'Hikvision', name:'Hikvision DS-2CD2387G3-LIS2UY', spec:'8MP ColorVu Turret, wit', ill:'turret', was:29500, now:27000},
+    'dnvr4':{brand:'Dahua', name:'Dahua NVR4104HS-P-4KS3', spec:'Recorder, 4 PoE-poorten', ill:'nvr', was:22500, now:18500},
+    'dnvr8':{brand:'Dahua', name:'Dahua NVR4108HS-8P-4KS3', spec:'Recorder, 8 PoE-poorten, 4K', ill:'nvr', was:26000, now:25000},
+    'dnvr16':{brand:'Dahua', name:'Dahua DHI-NVR4216-16P-4KS3', spec:'Recorder, 16 PoE-poorten, 2 HDD', ill:'nvr', was:49500, now:39000},
     'nvr4':{brand:'Hikvision', name:'Hikvision DS-7604NXI-K1/4P', spec:'Recorder, 4 PoE-poorten', ill:'nvr', was:19500, now:16500},
     'nvr8':{brand:'Hikvision', name:'Hikvision DS-7608NXI-K2/8P', spec:'Recorder, 8 PoE-poorten', ill:'nvr', was:29500, now:26000},
     'nvr16':{brand:'Hikvision', name:'Hikvision DS-7616NXI-K2/16P', spec:'Recorder, 16 PoE-poorten', ill:'nvr', was:39500, now:35000},
@@ -377,8 +421,10 @@ ul,ol{margin:0;padding:0;list-style:none}
       if (a.res === 4) cam = 'h-3347';
       else { cam = 'h-2387b'; alt = 'h-2387g3'; }
     }
-    var rec = n <= 4 ? 'nvr4' : (n <= 8 ? 'nvr8' : 'nvr16');
-    if (a.count === 16) { rec = 'nvr16'; notes.push('Voor grotere systemen stellen wij graag een offerte op maat op. Dit advies met 8 camera’s en een 16-kanaals recorder is een startpunt dat u later eenvoudig uitbreidt.'); }
+    /* Recorder always matches the camera brand: Dahua NVR41xx/4216, Hikvision DS-76xx */
+    var pre = brand === 'dahua' ? 'dnvr' : 'nvr';
+    var rec = pre + (n <= 4 ? '4' : (n <= 8 ? '8' : '16'));
+    if (a.count === 16) { rec = pre + '16'; notes.push('Voor grotere systemen stellen wij graag een offerte op maat op. Dit advies met 8 camera’s en een 16-kanaals recorder is een startpunt dat u later eenvoudig uitbreidt.'); }
     if (a.brand === 'geen') notes.push('U heeft geen merkvoorkeur; wij adviseren Dahua vanwege de uitstekende prijs-kwaliteitverhouding.');
     var lines = [{id:cam, qty:n},{id:rec, qty:1},{id:'hdd', qty:1}];
     var total = lines.reduce(function(s,l){ return s + l.qty * P[l.id].now; }, 0);
@@ -388,7 +434,7 @@ ul,ol{margin:0;padding:0;list-style:none}
     var place = {woning:'uw woning', winkel:'uw winkel of kantoor', magazijn:'uw magazijn of bedrijfsterrein'}[a.where];
     var s = 'Voor ' + place + ' met ' + LABEL.count[a.count].toLowerCase() + ' adviseren wij ' + r.n + ' ' + (P[r.cam].spec.indexOf('8MP') === 0 ? '8MP' : '4MP') + '-camera’s van ' + P[r.cam].brand;
     s += (a.night === 'ja' && /kleur/.test(P[r.cam].spec)) ? ' met nachtbeeld in kleur' : '';
-    s += ', een PoE-recorder met voldoende poorten en een harde schijf voor de opnames.';
+    s += ', een PoE-recorder van hetzelfde merk met voldoende poorten en een harde schijf voor de opnames.';
     return s;
   }
 
